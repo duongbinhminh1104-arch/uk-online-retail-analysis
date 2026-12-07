@@ -266,7 +266,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 17933,633.0,1,105.99,1,1,1,Hibernating
 17479,633.0,1,389.26,1,2,2,Hibernating
 13612,633.0,1,818.29,1,2,3,Hibernating
-13902,633.0,5,34023.26,1,4,5,At risk
+13902,633.0,5,30392.46,1,4,5,At risk
 15496,632.0,1,146.14,1,1,1,Hibernating
 18131,632.0,1,222.96,1,1,1,Hibernating
 13128,632.0,1,263.5,1,1,1,Hibernating
@@ -601,6 +601,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 16733,530.0,1,259.68,1,1,1,Hibernating
 17437,530.0,1,369.68,1,2,2,Hibernating
 12485,530.0,1,708.1,1,2,3,Hibernating
+12346,530.0,11,372.86,1,5,2,At risk
 17448,530.0,41,14448.67,1,5,5,At risk
 13620,529.0,1,112.34,1,1,1,Hibernating
 14774,529.0,1,241.45,1,1,1,Hibernating
@@ -1171,7 +1172,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 14278,410.0,1,205.83,1,1,1,Hibernating
 16962,410.0,1,251.04,1,1,1,Hibernating
 15536,410.0,1,259.09,1,1,1,Hibernating
-12411,410.0,1,346.9,1,1,2,Hibernating
+12411,410.0,1,346.9,2,1,2,Hibernating
 13274,410.0,1,360.85,2,2,2,Hibernating
 16785,410.0,1,533.78,2,2,2,Hibernating
 17327,410.0,2,152.35,2,2,1,Hibernating
@@ -1691,7 +1692,6 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 15395,326.0,1,107.45,2,1,1,Hibernating
 18233,326.0,1,440.0,2,2,2,Hibernating
 13898,326.0,2,686.4,2,2,3,Hibernating
-12346,326.0,12,77556.46,2,5,5,At risk
 14090,325.0,1,76.32,2,1,1,Hibernating
 12665,325.0,3,259.6,2,3,1,At risk
 15262,324.0,3,418.82,2,3,2,At risk
@@ -1913,7 +1913,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 16766,274.0,2,1145.6,2,3,3,At risk
 13133,274.0,3,200.45,2,3,1,At risk
 14114,274.0,7,1364.09,2,4,4,At risk
-13708,272.0,1,283.33,2,1,1,Hibernating
+13708,272.0,1,283.33,2,1,2,Hibernating
 15388,271.0,1,140.54,2,1,1,Hibernating
 14962,271.0,4,366.91,2,3,2,At risk
 13716,270.0,1,138.28,2,1,1,Hibernating
@@ -1984,7 +1984,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 17698,261.0,1,154.95,2,1,1,Hibernating
 16063,261.0,1,335.32,2,1,2,Hibernating
 14348,261.0,1,409.57,2,2,2,Hibernating
-16022,261.0,1,602.63,2,2,2,Hibernating
+16022,261.0,1,602.63,2,2,3,Hibernating
 13341,261.0,1,775.85,2,2,3,Hibernating
 13512,261.0,4,713.39,2,3,3,At risk
 16769,261.0,4,1117.05,2,3,3,At risk
@@ -2109,8 +2109,8 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 14532,237.0,11,3845.78,2,5,5,At risk
 16617,236.0,1,151.85,2,1,1,Hibernating
 16217,236.0,2,304.25,2,2,2,Hibernating
+15749,236.0,2,14822.0,2,3,5,At risk
 12754,236.0,3,3010.74,2,3,5,At risk
-15749,236.0,3,44534.3,2,3,5,At risk
 16947,236.0,4,946.71,2,3,3,At risk
 18009,236.0,8,2144.23,2,4,4,At risk
 15225,235.0,1,409.4,2,2,2,Hibernating
@@ -2243,6 +2243,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13976,207.0,4,1192.36,2,3,3,At risk
 14320,207.0,5,1346.75,2,4,4,At risk
 17504,207.0,18,9490.17,2,5,5,At risk
+16446,206.0,1,2.9,2,1,1,Hibernating
 12690,206.0,1,335.01,2,1,2,Hibernating
 13572,206.0,1,1384.25,2,2,4,Hibernating
 17556,206.0,2,300.67,2,2,2,Hibernating
@@ -2308,7 +2309,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 15925,195.0,1,207.15,2,1,1,Hibernating
 15897,195.0,2,208.59,2,2,1,Hibernating
 16567,195.0,2,865.6,2,3,3,At risk
-12426,195.0,2,1201.21,2,3,3,At risk
+12426,195.0,2,1201.21,2,3,4,At risk
 17051,195.0,4,706.49,2,3,3,At risk
 17152,195.0,4,2016.5,2,4,4,At risk
 16889,195.0,6,2526.65,2,4,4,At risk
@@ -2344,7 +2345,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13682,188.0,1,59.5,2,1,1,Hibernating
 16963,188.0,1,110.55,2,1,1,Hibernating
 17708,188.0,4,884.18,2,3,3,At risk
-12468,188.0,5,3238.74,2,4,5,At risk
+12468,188.0,5,3238.74,3,4,5,Loyal
 14682,188.0,6,1514.81,3,4,4,Loyal
 14512,188.0,7,1215.97,3,4,4,Loyal
 16883,188.0,19,2246.06,3,5,4,Loyal
@@ -3076,7 +3077,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 15504,82.0,4,391.45,3,3,2,Loyal
 15675,82.0,4,542.04,3,3,2,Loyal
 18232,82.0,4,592.97,3,3,2,Loyal
-16080,82.0,4,602.56,3,3,2,Loyal
+16080,82.0,4,602.56,3,3,3,Loyal
 18017,82.0,4,688.0,3,3,3,Loyal
 12379,82.0,4,1470.22,3,4,4,Loyal
 12527,82.0,5,717.51,3,4,3,Loyal
@@ -3087,7 +3088,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 17848,82.0,30,3538.46,3,5,5,Loyal
 16215,81.0,1,242.35,3,1,1,Hibernating
 13356,81.0,1,768.24,3,2,3,Hibernating
-16624,81.0,2,810.57,3,2,3,Hibernating
+16624,81.0,2,810.57,3,3,3,Loyal
 15341,81.0,2,2402.72,3,3,4,Loyal
 15888,81.0,3,423.49,3,3,2,Loyal
 13038,81.0,3,908.46,3,3,3,Loyal
@@ -3244,10 +3245,10 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 16321,73.0,7,604.55,3,4,3,Loyal
 17950,73.0,7,1166.29,3,4,3,Loyal
 16681,73.0,7,1921.84,3,4,4,Loyal
+14609,73.0,8,1078.2,3,4,3,Loyal
 18242,73.0,8,3605.21,3,5,5,Loyal
 15841,73.0,9,2742.41,3,5,4,Loyal
 16182,73.0,9,9971.65,3,5,5,Loyal
-14609,73.0,10,1486.2,3,5,4,Loyal
 14978,73.0,10,3112.19,3,5,5,Loyal
 13397,73.0,10,3191.87,3,5,5,Loyal
 13901,73.0,15,5676.34,3,5,5,Loyal
@@ -3516,7 +3517,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 16753,59.0,1,223.92,3,1,1,Hibernating
 12667,59.0,1,460.13,3,2,2,Hibernating
 15840,59.0,2,355.56,3,2,2,Hibernating
-17489,59.0,2,376.64,3,2,2,Hibernating
+17489,59.0,2,376.64,4,2,2,New / Promising
 14761,59.0,3,447.92,4,3,2,Loyal
 15831,59.0,3,794.64,4,3,3,Loyal
 17064,59.0,3,855.45,4,3,3,Loyal
@@ -3622,7 +3623,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 12473,54.0,3,2585.73,4,3,4,Loyal
 17527,54.0,4,939.37,4,3,3,Loyal
 17201,54.0,4,1132.6,4,3,3,Loyal
-12463,54.0,4,1200.78,4,4,3,Champions
+12463,54.0,4,1200.78,4,4,4,Champions
 16389,54.0,4,1382.07,4,4,4,Champions
 16412,54.0,5,593.19,4,4,2,Champions
 17534,54.0,5,1668.83,4,4,4,Champions
@@ -3980,7 +3981,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13327,39.0,20,9134.48,4,5,5,Champions
 16729,39.0,21,7202.01,4,5,5,Champions
 17696,39.0,27,7679.59,4,5,5,Champions
-16029,39.0,106,109620.87,4,5,5,Champions
+16029,39.0,106,105499.59,4,5,5,Champions
 14974,38.0,1,89.94,4,1,1,New / Promising
 18105,38.0,1,113.48,4,1,1,New / Promising
 17947,38.0,1,176.68,4,1,1,New / Promising
@@ -4463,7 +4464,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13410,25.0,9,2201.96,4,5,4,Champions
 12676,25.0,10,2333.09,4,5,4,Champions
 14640,25.0,10,3649.36,4,5,5,Champions
-14533,25.0,11,3466.37,4,5,5,Champions
+14533,25.0,11,3382.37,4,5,5,Champions
 13735,25.0,13,9762.77,4,5,5,Champions
 17314,25.0,17,4904.43,4,5,5,Champions
 17220,25.0,21,4451.41,4,5,5,Champions
@@ -4628,7 +4629,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 16511,22.0,6,1758.49,4,4,4,Champions
 12391,22.0,6,2724.84,4,4,4,Champions
 17621,22.0,6,3175.12,4,4,5,Champions
-14285,22.0,8,3284.42,4,4,5,Champions
+14285,22.0,8,3284.42,4,5,5,Champions
 12380,22.0,8,7210.65,4,5,5,Champions
 14820,22.0,9,1274.76,4,5,4,Champions
 16350,22.0,9,2253.89,4,5,4,Champions
@@ -4688,7 +4689,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 15850,20.0,6,1006.75,4,4,3,Champions
 14984,20.0,6,1260.51,4,4,4,Champions
 14477,20.0,7,1969.6,4,4,4,Champions
-14595,20.0,8,2164.45,4,4,4,Champions
+14595,20.0,8,2164.45,5,4,4,Champions
 13988,20.0,8,4757.8,5,5,5,Champions
 12778,20.0,9,1541.68,5,5,4,Champions
 14704,20.0,9,1720.58,5,5,4,Champions
@@ -4795,10 +4796,10 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 17371,18.0,6,651.37,5,4,3,Champions
 13238,18.0,6,1006.63,5,4,3,Champions
 16261,18.0,6,1041.16,5,4,3,Champions
-17360,18.0,6,1200.51,5,4,3,Champions
+17360,18.0,6,1200.51,5,4,4,Champions
 14657,18.0,6,1450.19,5,4,4,Champions
 13456,18.0,6,1766.72,5,4,4,Champions
-16633,18.0,6,2883.1,5,4,4,Champions
+16633,18.0,6,2883.1,5,4,5,Champions
 18139,18.0,6,8438.34,5,4,5,Champions
 16330,18.0,7,625.38,5,4,3,Champions
 17155,18.0,7,892.46,5,4,3,Champions
@@ -4928,7 +4929,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 15632,16.0,8,3285.31,5,5,5,Champions
 16271,16.0,8,3367.82,5,5,5,Champions
 12388,16.0,8,3901.11,5,5,5,Champions
-14277,16.0,8,16789.16,5,5,5,Champions
+14277,16.0,8,6367.16,5,5,5,Champions
 12494,16.0,9,1563.27,5,5,4,Champions
 13588,16.0,9,2478.95,5,5,4,Champions
 12937,16.0,9,3097.61,5,5,5,Champions
@@ -4959,7 +4960,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 14946,15.0,1,100.9,5,1,1,New / Promising
 17385,15.0,1,256.11,5,1,1,New / Promising
 14703,15.0,1,318.17,5,1,2,New / Promising
-13332,15.0,1,350.9,5,1,2,New / Promising
+13332,15.0,1,350.9,5,2,2,New / Promising
 13978,15.0,2,196.79,5,2,1,New / Promising
 13525,15.0,2,628.78,5,2,3,New / Promising
 12531,15.0,2,1771.2,5,3,4,Loyal
@@ -5097,7 +5098,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13081,12.0,28,56838.37,5,5,5,Champions
 15601,12.0,30,14191.74,5,5,5,Champions
 13418,12.0,31,11559.66,5,5,5,Champions
-15838,12.0,34,73205.5,5,5,5,Champions
+15838,12.0,34,57387.1,5,5,5,Champions
 13004,12.0,36,11650.85,5,5,5,Champions
 18041,12.0,38,8018.77,5,5,5,Champions
 14349,11.0,1,133.5,5,1,1,New / Promising
@@ -5287,7 +5288,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 14659,9.0,9,2529.93,5,5,4,Champions
 15687,9.0,9,2993.1,5,5,5,Champions
 12562,9.0,9,4426.92,5,5,5,Champions
-16938,9.0,9,6995.36,5,5,5,Champions
+16938,9.0,9,6162.11,5,5,5,Champions
 16813,9.0,10,1652.18,5,5,4,Champions
 15434,9.0,11,2567.06,5,5,4,Champions
 15380,9.0,11,3248.96,5,5,5,Champions
@@ -5324,7 +5325,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13854,9.0,39,11944.56,5,5,5,Champions
 17576,9.0,41,8705.6,5,5,5,Champions
 16839,9.0,44,21758.25,5,5,5,Champions
-17450,9.0,51,244784.25,5,5,5,Champions
+17450,9.0,51,241616.25,5,5,5,Champions
 14298,9.0,82,91194.49,5,5,5,Champions
 17942,8.0,1,77.5,5,1,1,New / Promising
 12587,8.0,1,104.0,5,1,1,New / Promising
@@ -5631,9 +5632,9 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13078,4.0,57,29018.06,5,5,5,Champions
 13199,4.0,66,15949.21,5,5,5,Champions
 16013,4.0,84,56078.44,5,5,5,Champions
-12971,4.0,116,15704.6,5,5,5,Champions
+12971,4.0,116,15474.2,5,5,5,Champions
 15061,4.0,127,126387.57,5,5,5,Champions
-13694,4.0,143,195640.69,5,5,5,Champions
+13694,4.0,142,194656.69,5,5,5,Champions
 15195,3.0,1,3861.0,5,2,5,New / Promising
 15883,3.0,2,396.48,5,2,2,New / Promising
 17232,3.0,2,417.77,5,2,2,New / Promising
@@ -5753,7 +5754,7 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 13860,2.0,5,1245.9,5,4,4,Champions
 14719,2.0,5,1581.84,5,4,4,Champions
 17554,2.0,5,1952.45,5,4,4,Champions
-14251,2.0,5,2879.7,5,4,4,Champions
+14251,2.0,5,2879.7,5,4,5,Champions
 16358,2.0,5,2919.65,5,4,5,Champions
 12358,2.0,5,3447.07,5,4,5,Champions
 15208,2.0,6,970.52,5,4,3,Champions
@@ -5828,7 +5829,6 @@ customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,segment
 14911,2.0,378,280026.15,5,5,5,Champions
 12713,1.0,1,794.55,5,2,3,New / Promising
 12985,1.0,2,1239.38,5,3,4,Loyal
-16446,1.0,2,168472.5,5,3,5,Loyal
 15344,1.0,3,563.94,5,3,2,Loyal
 12526,1.0,3,1172.66,5,3,3,Loyal
 12680,1.0,4,790.81,5,3,3,Loyal
